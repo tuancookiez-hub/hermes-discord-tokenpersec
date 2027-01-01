@@ -1,5 +1,11 @@
 # discord-tps
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-discord-tokenpersec)](./LICENSE)
+[![Python](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-discord-tokenpersec)](https://www.python.org/)
+[![Hermes plugin](https://img.shields.io/badge/Hermes-Agent_plugin-5865F2)](https://github.com/NousResearch/hermes-agent)
+[![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-discord-tokenpersec/main)](https://github.com/tuancookiez-hub/hermes-discord-tokenpersec/commits/main)
+[![CI](https://img.shields.io/github/actions/workflow/status/tuancookiez-hub/hermes-discord-tokenpersec/ci.yml?label=CI)](https://github.com/tuancookiez-hub/hermes-discord-tokenpersec/actions/workflows/ci.yml)
+
 **discord-tps** is a Hermes Agent plugin that shows live tokens-per-second and the
 active model on a Discord bot's presence.
 
